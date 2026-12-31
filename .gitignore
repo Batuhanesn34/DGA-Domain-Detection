@@ -1,0 +1,23 @@
+# Generated artifacts and downloaded source data
+DGA_Benchmark/
+DGA_Results*.zip
+*.parquet
+*.joblib
+*.pt
+*.pth
+*.zip
+*.pdf
+*.pptx
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
